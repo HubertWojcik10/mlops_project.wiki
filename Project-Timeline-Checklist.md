@@ -25,7 +25,7 @@
 - [ ] Write unit tests related to model construction and or model training (M16) [HUBERT]
 - [ ] Calculate the code coverage (M16) [HUBERT]
 - [ ] Get some continuous integration running on the GitHub repository (M17) [KATA] 
-- [ ] ~~Add caching and multi-os/python/pytorch testing to your continuous integration (M17) ~~
+- [ ] ~~Add caching and multi-os/python/pytorch testing to your continuous integration (M17)~~
 - [ ] ~~Add a linting step to your continuous integration (M17)~~
 - [ ] Add pre-commit hooks to your version control setup (M18) BLACK LIBRARY
 - [ ] Add a continues workflow that triggers when data changes (M19) __CHECK__
