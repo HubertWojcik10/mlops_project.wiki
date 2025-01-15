@@ -16,8 +16,8 @@
 - [x] Used Hydra to load the configurations and manage your hyperparameters (M11)
 - [x] Use profiling to optimize your code (M12)
 - [x] Use logging to log important events in your code (M14)
-- [x] Use Weights & Biases to log training progress and other important metrics/artifacts in your code (M14) [GERMAN]
-- [x] Consider running a hyperparameter optimization sweep (M14) [GERMAN]
+- [x] Use Weights & Biases to log training progress and other important metrics/artifacts in your code (M14)
+- [x] Consider running a hyperparameter optimization sweep (M14)
 - [ ] ~~Use PyTorch-lightning (if applicable) to reduce the amount of boilerplate in your code (M15)~~
 
 ## Week 2
@@ -36,7 +36,7 @@
 - [ ] Create a FastAPI application that can do inference using your model (M22) [THE DUO]
 - [ ] Deploy your model in GCP using either Functions or Run as the backend (M23) [KEERTHI ?]
 - [ ] Write API tests for your application and setup continues integration for these (M24) [THE DUO]
-- [ ] Load test your application (M24) __SKIP__
+- [ ] ~~Load test your application (M24)~~
 - [ ] ~~Create a more specialized ML-deployment API using either ONNX or BentoML, or both (M25)~~
 - [ ] ~~Create a frontend for your API (M26)~~
 
