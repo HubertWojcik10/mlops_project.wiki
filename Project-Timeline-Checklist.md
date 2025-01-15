@@ -14,8 +14,8 @@
 - [ ] Build the docker files locally and make sure they work as intended (M10)[KEERTHI]
 - [x] Write one or multiple configurations files for your experiments (M11) 
 - [x] Used Hydra to load the configurations and manage your hyperparameters (M11)
-- [ ] Use profiling to optimize your code (M12) [KATA] 
-- [ ] Use logging to log important events in your code (M14) [KATA] 
+- [x] Use profiling to optimize your code (M12)
+- [x] Use logging to log important events in your code (M14)
 - [ ] Use Weights & Biases to log training progress and other important metrics/artifacts in your code (M14) [KATA]
 - [ ] Consider running a hyperparameter optimization sweep (M14) [GERMAN]
 - [ ] ~~Use PyTorch-lightning (if applicable) to reduce the amount of boilerplate in your code (M15)~~
