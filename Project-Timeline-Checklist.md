@@ -18,15 +18,15 @@
 - [ ] Use logging to log important events in your code (M14) [KATA] 
 - [ ] Use Weights & Biases to log training progress and other important metrics/artifacts in your code (M14) [KATA]
 - [ ] Consider running a hyperparameter optimization sweep (M14) [GERMAN]
-- [ ] Use PyTorch-lightning (if applicable) to reduce the amount of boilerplate in your code (M15) __SKIP__
+- [ ] ~~Use PyTorch-lightning (if applicable) to reduce the amount of boilerplate in your code (M15)~~
 
 ## Week 2
 - [ ] Write unit tests related to the data part of your code (M16) [HUBERT]
 - [ ] Write unit tests related to model construction and or model training (M16) [HUBERT]
 - [ ] Calculate the code coverage (M16) [HUBERT]
 - [ ] Get some continuous integration running on the GitHub repository (M17) [KATA] 
-- [ ] Add caching and multi-os/python/pytorch testing to your continuous integration (M17) __SKIP__
-- [ ] Add a linting step to your continuous integration (M17) __SKIP__
+- [ ] ~~Add caching and multi-os/python/pytorch testing to your continuous integration (M17) ~~
+- [ ] ~~Add a linting step to your continuous integration (M17)~~
 - [ ] Add pre-commit hooks to your version control setup (M18) BLACK LIBRARY
 - [ ] Add a continues workflow that triggers when data changes (M19) __CHECK__
 - [ ] Add a continues workflow that triggers when changes to the model registry is made (M19) __CHECK__
@@ -37,8 +37,8 @@
 - [ ] Deploy your model in GCP using either Functions or Run as the backend (M23) [KEERTHI ?]
 - [ ] Write API tests for your application and setup continues integration for these (M24) [THE DUO]
 - [ ] Load test your application (M24) __SKIP__
-- [ ] Create a more specialized ML-deployment API using either ONNX or BentoML, or both (M25) __SKIP__
-- [ ] Create a frontend for your API (M26) __SKIP__
+- [ ] ~~Create a more specialized ML-deployment API using either ONNX or BentoML, or both (M25)~~
+- [ ] ~~Create a frontend for your API (M26)~~
 
 ## Week 3 [LATER]
 - [ ] Check how robust your model is towards data drifting (M27)
