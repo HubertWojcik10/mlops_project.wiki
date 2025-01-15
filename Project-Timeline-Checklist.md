@@ -4,7 +4,7 @@
 - [x] Create a dedicated environment for you project to keep track of your packages (M2)
 - [x] Create the initial file structure using cookiecutter with an appropriate template (M6)
 - [x] Fill out the `data.py` file such that it downloads whatever data you need and preprocesses it (if necessary) (M6)
-- [x] Add a model to `model.py` and a training procedure to `train.py` and get that running (M6) **we can use ignite**
+- [x] Add a model to `model.py` and a training procedure to `train.py` and get that running (M6)
 - [ ] Remember to fill out the `requirements.txt` and `requirements_dev.txt` file with whatever dependencies that you are using (M2+M6) [AT THE END]
 - [ ] Remember to comply with good coding practices (`pep8`) while doing the project (M7) [KEERTHI]
 - [ ] Do a bit of code typing and remember to document essential parts of your code (M7)[HUBERT]
@@ -27,7 +27,7 @@
 - [ ] Get some continuous integration running on the GitHub repository (M17) [KATA] 
 - [ ] Add caching and multi-os/python/pytorch testing to your continuous integration (M17) __SKIP__
 - [ ] Add a linting step to your continuous integration (M17) __SKIP__
-- [ ] Add pre-commit hooks to your version control setup (M18) __SKIP__
+- [ ] Add pre-commit hooks to your version control setup (M18) BLACK LIBRARY
 - [ ] Add a continues workflow that triggers when data changes (M19) __CHECK__
 - [ ] Add a continues workflow that triggers when changes to the model registry is made (M19) __CHECK__
 - [ ] Create a data storage in GCP Bucket for your data and link this with your data version control setup (M21) __CHECK__
