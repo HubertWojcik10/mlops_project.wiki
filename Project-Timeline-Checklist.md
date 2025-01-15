@@ -8,7 +8,7 @@
 - [ ] Remember to fill out the `requirements.txt` and `requirements_dev.txt` file with whatever dependencies that you are using (M2+M6) [AT THE END]
 - [ ] Remember to comply with good coding practices (`pep8`) while doing the project (M7) [KEERTHI]
 - [ ] Do a bit of code typing and remember to document essential parts of your code (M7)[HUBERT]
-- [ ] Setup version control for your data or part of your data (M8) [HUBERT]
+- [x] Setup version control for your data or part of your data (M8) [HUBERT]
 - [ ] Add command line interfaces and project commands to your code where it makes sense (M9) __SKIP__
 - [ ] Construct one or multiple docker files for your code (M10) [KEERTHI]
 - [ ] Build the docker files locally and make sure they work as intended (M10)[KEERTHI]
