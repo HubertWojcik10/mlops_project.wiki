@@ -1,6 +1,6 @@
 ## How to run the API locally?
 - `pip install fastapi uvicorn`
-- from the root folder, run `uvicor src.mlops_project.api:app --reload`
+- from the root folder, run `uvicorn src.mlops_project.api:app --reload`
 - for a better UI experience, navigate to _http://localhost:8000/docs_
 
 ## API Endpoints 
