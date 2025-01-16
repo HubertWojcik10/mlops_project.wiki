@@ -9,7 +9,7 @@ Prerequisites:
 - a trained model accessible locally (make sure to align the path)
 
 1. Sample Data:
-- every time the endpoint is called, it outputs a sample image. Useful for EDA.
+- every time the endpoint is called, it outputs a sample image. Useful for EDA. Note: the bigger the size you select, the bigger the image will be, but the resolution might be bad.
 2. Sample Prediction:
 - browse around predictions by inserting test sample_ids (think of them as image indices). Useful to check the exact predictions of a model.
 3. Sample from File:
