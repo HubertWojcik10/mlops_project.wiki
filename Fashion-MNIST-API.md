@@ -14,3 +14,5 @@ Prerequisites:
 - browse around predictions by inserting test sample_ids (think of them as image indices). Useful to check the exact predictions of a model.
 3. Sample from File:
 - insert your images (you can use the sample data endpoint) and find out the model outputs!
+
+![Screenshot 2025-01-16 at 15 37 22](https://github.com/user-attachments/assets/6465eeef-d195-42bd-838c-047bc406b005)
