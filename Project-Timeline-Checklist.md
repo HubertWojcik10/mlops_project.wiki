@@ -21,16 +21,16 @@
 - [ ] ~~Use PyTorch-lightning (if applicable) to reduce the amount of boilerplate in your code (M15)~~
 
 ## Week 2
-- [x] Write unit tests related to the data part of your code (M16) [HUBERT]
-- [x] Write unit tests related to model construction and or model training (M16) [HUBERT]
+- [x] Write unit tests related to the data part of your code (M16)
+- [x] Write unit tests related to model construction and or model training (M16)
 - [ ] ~~Calculate the code coverage (M16)~~
 - [ ] Get some continuous integration running on the GitHub repository (M17) [KATA] 
 - [ ] ~~Add caching and multi-os/python/pytorch testing to your continuous integration (M17)~~
 - [ ] ~~Add a linting step to your continuous integration (M17)~~
 - [ ] Add pre-commit hooks to your version control setup (M18) BLACK LIBRARY
 - [ ] Add a continues workflow that triggers when data changes (M19) __CHECK__
-- [ ] Add a continues workflow that triggers when changes to the model registry is made (M19) __CHECK__
-- [ ] Create a data storage in GCP Bucket for your data and link this with your data version control setup (M21) __CHECK__
+- [ ] Add a continues workflow that triggers when changes to the model registry is made (M19) __CHECK__ NOT A CORE MODULE
+- [ ] Create a data storage in GCP Bucket for your data and link this with your data version control setup (M21) __CHECK__ NOT A CORE MODULE
 - [ ] Create a trigger workflow for automatically building your docker images (M21) [KEERTHI]
 - [ ] Get your model training in GCP using either the Engine or Vertex AI (M21) [KEERTHI ?]
 - [ ] Create a FastAPI application that can do inference using your model (M22) [THE DUO]
